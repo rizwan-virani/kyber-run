@@ -1,0 +1,54 @@
+Kyber Run — License
+Copyright (c) 2026 Rizwan Virani
+
+This repository is dual-licensed: the software framework and interface code under
+the MIT License, and the game content under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International License.
+
+================================================================================
+
+The software framework and underlying interface code contained in this repository are licensed under the MIT License:
+
+Copyright (c) 2026 Rizwan Virani
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------------
+
+The game content, including the pilot archetypes, their names and biographies,
+the ability design, and the scoring and balance design, is licensed under the
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
+
+To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-sa/4.0/ or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
+
+--------------------------------------------------------------------------------
+
+Trademark and attribution note
+
+"Star Wars" and its associated characters, names, and marks are trademarks of
+Lucasfilm Ltd. / The Walt Disney Company. This project is an original,
+independently written game inspired by the space-fantasy genre. It is not
+affiliated with, endorsed by, sponsored by, or derived from the code, art, or
+assets of any Star Wars product, and it uses no trademarked name, character, or
+likeness. Every pilot here is an original archetype, and all code, artwork,
+sound, and written content in this repository are original.
+
+By applying this dual-licensing scheme, the code remains modular and forkable for
+engineering purposes, while the written game content remains protected against
+commercial exploitation.

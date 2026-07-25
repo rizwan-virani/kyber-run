@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kyber Run — a starfighter's trail through the crystal fields</title>
+  <meta name="description" content="A modern, Star-Wars-flavoured take on Snake: pick a pilot, thread an asteroid field, and grab kyber crystals that grow a deadly ion trail behind your ship." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="app">
+
+    <!-- ===== TITLE / SETUP ===== -->
+    <section id="menu" class="screen">
+      <div class="stars-bg" aria-hidden="true"></div>
+
+      <header class="brand">
+        <h1 class="title">KYBER<span>RUN</span></h1>
+        <p class="tagline">A starfighter's trail through the crystal fields</p>
+        <p class="best-line" id="bestLine"></p>
+      </header>
+
+      <div class="setup">
+        <!-- rules -->
+        <div class="row modes">
+          <div class="seg" id="diffSeg">
+            <span class="seg-label">Skill</span>
+            <button class="seg-btn" data-diff="padawan">Padawan</button>
+            <button class="seg-btn active" data-diff="knight">Knight</button>
+            <button class="seg-btn" data-diff="master">Master</button>
+          </div>
+          <div class="seg" id="wallsSeg">
+            <span class="seg-label">Walls</span>
+            <button class="seg-btn active" data-walls="solid">Solid</button>
+            <button class="seg-btn" data-walls="wrap">Wrap-around</button>
+          </div>
+        </div>
+
+        <!-- pilot picker -->
+        <div class="picker" id="picker"></div>
+
+        <div class="row actions">
+          <label class="sound-toggle"><input type="checkbox" id="soundChk" checked /> <span>Sound</span></label>
+          <button id="startBtn" class="cta">Launch Run</button>
+        </div>
+
+        <p class="controls-hint" id="controlsHint"></p>
+      </div>
+
+      <footer class="credit">
+        Original game · no affiliation with Lucasfilm or Disney · built for fun.
+      </footer>
+    </section>
+
+    <!-- ===== RUN ===== -->
+    <section id="game" class="screen hidden">
+      <div class="topbar">
+        <button id="quitBtn" class="mini">‹ Menu</button>
+        <div class="run-label" id="runLabel"></div>
+        <div class="topbar-right">
+          <button id="soundBtn" class="mini" title="Toggle sound">♪</button>
+          <button id="pauseBtn" class="mini">Pause</button>
+        </div>
+      </div>
+      <div class="stage">
+        <canvas id="board"></canvas>
+      </div>
+      <p class="controls-hint" id="matchControls"></p>
+    </section>
+
+    <!-- ===== RESULT ===== -->
+    <div id="result" class="overlay hidden">
+      <div class="result-card">
+        <canvas id="endPortrait" width="132" height="132"></canvas>
+        <h2 id="endTitle">Run Ended</h2>
+        <p id="endSub"></p>
+        <div class="end-stats" id="endStats"></div>
+        <div class="result-actions">
+          <button id="againBtn" class="cta">Fly Again</button>
+          <button id="menuBtn" class="mini">Change Pilot</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/portraits.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>
